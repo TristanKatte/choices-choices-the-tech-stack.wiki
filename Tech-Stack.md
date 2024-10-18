@@ -1,7 +1,7 @@
 # Gekozen tech stack
 
 ### Next.js
-### Headless cms: Directus
+### Headless cms: Sanity
 
 ## Next.js
 
