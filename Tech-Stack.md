@@ -81,7 +81,7 @@ Met functies zoals snel vernieuwen en een intuïtief, op bestanden gebaseerd rou
 
 ### CMX Nextjs
 
-k heb gekozen voor Directus omdat dit de afgelopen projecten fijn mee was om te werken.Ik  vind ik het eenvoudig te gebruiken en heeft het duidelijke documentatie, daarnaast is de interface simpel en zelfs voor non technische personen eenvoudig te gebruiken.
+Ik heb gekozen voor Directus, omdat dit de afgelopen projecten fijn mee was om te werken.Ik  vind ik het eenvoudig te gebruiken en heeft het duidelijke documentatie, daarnaast is de interface simpel en zelfs voor non technische personen eenvoudig te gebruiken.
 
 
 
