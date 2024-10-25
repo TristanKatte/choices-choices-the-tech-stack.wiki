@@ -1,7 +1,7 @@
 # Gekozen tech stack
 
 ### Next.js
-### Headless cms: Sanity
+### Headless cms: Directus
 
 ## Next.js
 
@@ -78,5 +78,9 @@ Kort samengevat: Next js zorgt voor minder werk met back-end werk, waardoor je a
 
 Met functies zoals snel vernieuwen en een intuïtief, op bestanden gebaseerd routeringssysteem, biedt Next.js een soepele ontwikkelaarservaring, waardoor het eenvoudiger wordt om je applicatie te bouwen en te onderhouden.
 
+
 ### CMX Nextjs
+
+
+
 
