@@ -65,7 +65,7 @@ Next.js biedt verschillende methoden voor het ophalen van gegevens, zoals getSta
 
 ## Directus
 
-Directus is een modern headless cms systeem dat gebruik maakt van gestructureerde content dat eindeloos herhaald kan worden door elk kanaal en een samenstelbare aanpak om bedrijven te helpen verbinding te maken met elke technologie, gegevensbron en front-endframework van derden.
+Directus is een Realtime API en app dashboard voor het beheren van SQL database content.
 
 
 ### User Experience Nextjs
