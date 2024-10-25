@@ -63,9 +63,9 @@ Next.js ondersteunt meerdere css oplossingen, waaronder css modules, css-in-Java
 
 Next.js biedt verschillende methoden voor het ophalen van gegevens, zoals getStaticProps en getServerSideProps, voor het ophalen van gegevens tijdens het bouwen of aanvragen.
 
-## Sanity
+## Directus
 
-Sanity is een modern headless cms systeem dat gebruik maakt van gestructureerde content dat eindeloos herhaald kan worden door elk kanaal en een samenstelbare aanpak om bedrijven te helpen verbinding te maken met elke technologie, gegevensbron en front-endframework van derden.
+Directus is een modern headless cms systeem dat gebruik maakt van gestructureerde content dat eindeloos herhaald kan worden door elk kanaal en een samenstelbare aanpak om bedrijven te helpen verbinding te maken met elke technologie, gegevensbron en front-endframework van derden.
 
 
 ### User Experience Nextjs
