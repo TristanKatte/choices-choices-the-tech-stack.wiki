@@ -65,10 +65,18 @@ Next.js biedt verschillende methoden voor het ophalen van gegevens, zoals getSta
 
 ## Directus
 
-Directus is een Realtime API en app dashboard voor het beheren van SQL database content.
+Directus is een Realtime API en app dashboard voor het beheren van SQL database content. Een groot voordeel is dat het Open Source is, waardoor je volledige controle hebt over de broncode. Dit biedt flexibiliteit en aanpasbaarheid, wat vooral belangrijk is bij projecten met specifieke datamodellen. Een ander voordeel is dat Directus uitgebreide documentatie biedt, wat de leercurve verlaagt voor developers. Het nadeel van een kleinere community betekent echter dat er minder kant-en-klare integraties beschikbaar zijn vergeleken met grotere platforms
 
 
 ### User Experience Nextjs
 
-Nextjs wordt door sommige developers
+Nextjs is een meta-framework van React en zowel een framework voor Front-end als Back-end. Met Next.js kun je, in tegenstelling tot traditionele React-applicaties, met Next.js je CMS of een database rechtstreeks op uw pagina's doorzoeken. Hierdoor is er geen proxy-backend-service meer nodig, waardoor ontwikkelaars zich kunnen concentreren op het integreren van de front-end met hun favoriete gegevensbron, zonder de last van back-end-webontwikkeling.
+
+Kort samengevat: Next js zorgt voor minder werk met back-end werk, waardoor je als developer meer front-end kan integreren op je project(en).
+
+### Developer Experience Nextjs
+
+Met functies zoals snel vernieuwen en een intuïtief, op bestanden gebaseerd routeringssysteem, biedt Next.js een soepele ontwikkelaarservaring, waardoor het eenvoudiger wordt om je applicatie te bouwen en te onderhouden.
+
+### CMX Nextjs
 
